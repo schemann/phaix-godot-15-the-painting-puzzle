@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://steps/step_01_carry_and_hang/loot_table.gd" id="1_table"]
+[ext_resource type="Resource" path="res://steps/step_01_carry_and_hang/items/flashlight.tres" id="2_flashlight"]
+[ext_resource type="Resource" path="res://steps/step_01_carry_and_hang/items/battery.tres" id="3_battery"]
+[ext_resource type="Resource" path="res://steps/step_01_carry_and_hang/items/vitamins.tres" id="4_vitamins"]
+[ext_resource type="Resource" path="res://steps/step_01_carry_and_hang/items/lockpick.tres" id="5_lockpick"]
+
+[resource]
+script = ExtResource("1_table")
+items = Array[Resource]([ExtResource("2_flashlight"), ExtResource("3_battery"), ExtResource("4_vitamins"), ExtResource("5_lockpick")])
+weights = Array[float]([2.0, 2.0, 3.0, 2.0])
+empty_weight = 5.0
+min_coins = 1
+max_coins = 5
+spider_chance = 0.05
